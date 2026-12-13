@@ -10,4 +10,4 @@ Site personnel : catalogue de services et projets.
 - assets/script.js
 
 ## Déploiement
-Publié via GitHub Pages : https://dzopensource-lab.github.io
+Publié via GitHub Pages : https://dzopensource-lab.github.io# Deploy trigger: 2026-12-13 21:36:24
